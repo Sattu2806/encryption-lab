@@ -32,3 +32,6 @@ animations/
 edit/
 recordings/
 assemble.py
+
+# the repo README is code documentation, so it is tracked
+!README.md
