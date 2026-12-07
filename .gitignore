@@ -1,0 +1,34 @@
+# environment
+.venv/
+__pycache__/
+.DS_Store
+
+# rendered media (rebuild with the commands in the README)
+*.mp4
+*.wav
+*.mp3
+animations/media/
+animations/.cache/
+animations/preview/
+edit/preview_*
+
+# generated VHS tapes (contain local absolute paths)
+recordings/tapes/
+
+# non-code files: kept locally, not in the repo
+*.md
+*.png
+*.json
+chapters.txt
+edit/segments.txt
+thumbnails/
+animations/out/
+animations/out_edit/
+recordings/out/
+recordings/out_edit/
+
+# video tooling: kept locally, not in the repo
+animations/
+edit/
+recordings/
+assemble.py
